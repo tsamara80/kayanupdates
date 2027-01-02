@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T14:33:17.136950+00:00",
+  "last_updated": "2027-01-02T13:04:17.316344+00:00",
   "updates": [
     {
       "category": "LIVE_NOW",
@@ -1879,14 +1879,6 @@
       "content": "Courses now support tags, making it easier for learners to find relevant content and for you to keep your library organized.\n\nWhat's new:\n- Add Language, Difficulty, and Topic tags from the course Settings\n- Learners can filter the course library by these tags\n- Tags appear on course cards for quick identification\n- Predefined, standardized tags ensure consistent categorization across your catalog\n- Tag filtering works across both All Courses and My Courses views\n\nHow to use it:\n1. Go to the Courses section in your dashboard and open the course you want to tag\n2. Open Settings for that course\n3. Under Course Tags, select the relevant Language, Difficulty, and Topic values\n4. Save the course — learners will see the tags immediately and can use filters to browse by them",
       "title_ar": "الوسوم في البرامج التدريبية",
       "content_ar": "أصبح بإمكانك الآن إضافة وسوم إلى البرامج التدريبية [Courses]، مما يسهّل على المتعلمين العثور على المحتوى المناسب ويساعدك على تنظيم مكتبتك بشكل أفضل.\n\nالمستجدات:\n- إضافة وسوم للغة والمستوى والموضوع من الإعدادات [Settings] الخاصة بكل برنامج تدريبي\n- يستطيع المتعلمون تصفية مكتبة البرامج التدريبية باستخدام هذه الوسوم\n- تظهر الوسوم على بطاقات البرامج التدريبية لتسهيل التعرف عليها بسرعة\n- الوسوم المحددة مسبقاً تضمن تصنيفاً موحداً عبر جميع البرامج في الكتالوج\n- تعمل التصفية بالوسوم في عرضَي جميع البرامج التدريبية والبرامج التدريبية الخاصة بي\n\nطريقة الاستخدام:\n1. انتقل إلى قسم البرامج التدريبية في لوحة التحكم وافتح البرنامج التدريبي الذي تريد إضافة وسوم إليه\n2. افتح الإعدادات [Settings] الخاصة بذلك البرنامج التدريبي\n3. ضمن قسم Course Tags، اختر قيم اللغة والمستوى والموضوع المناسبة\n4. احفظ البرنامج التدريبي — سيرى المتعلمون الوسوم فوراً ويتمكنون من التصفح بواسطتها",
-      "published": "2026-07-06"
-    },
-    {
-      "category": "LIVE_NOW",
-      "title": "Client Portal – File Share Notifications for Clients",
-      "content": "Clients now receive automatic notifications when you share a file with them through the Client Portal, eliminating the need to follow up manually.\n\nWhat is new:\n- Contacts receive an automatic in-app notification when a file is shared with them via the Client Portal\n- Push notifications are supported on both the web portal and the Kayan mobile app\n- Clients can manage their own notification preferences (in-app and push) directly from their portal settings\n\nHow to use it:\n1. Open the relevant contact record in your dashboard\n2. Navigate to the Files section in the right-hand panel\n3. Upload or select the file you want to share\n4. Enable the Upload to Client Portal toggle before saving\n5. The contact receives an in-app notification immediately, and a push notification if they have that enabled\n\nClient side – managing notification preferences:\n1. Client logs into the Client Portal\n2. Goes to Settings → Notification Preferences\n3. Toggles in-app and/or push notifications for file shares on or off\n4. Saves preferences",
-      "title_ar": "بوابة العملاء – إشعارات مشاركة الملفات للعملاء",
-      "content_ar": "أصبح بإمكان العملاء الآن تلقّي إشعارات تلقائية فور مشاركة ملف معهم عبر بوابة العملاء [Client Portal]، دون الحاجة إلى التواصل معهم يدوياً لإعلامهم.\n\nالمستجدات:\n- تصل إشعارات تلقائية داخل التطبيق إلى جهات الاتصال [Contacts] عند مشاركة أي ملف معهم عبر بوابة العملاء\n- تدعم المنصة إشعارات الدفع على كلٍّ من البوابة الإلكترونية وتطبيق Kayan للجوال\n- يمكن للعملاء إدارة تفضيلات الإشعارات الخاصة بهم (داخل التطبيق وإشعارات الدفع) مباشرةً من إعدادات البوابة\n\nطريقة الاستخدام:\n1. افتح سجل جهة الاتصال المعنية من لوحة التحكم\n2. انتقل إلى قسم Files في اللوحة الجانبية اليمنى\n3. ارفع الملف المراد مشاركته أو اخترْه من الملفات المتاحة\n4. فعّل خيار Upload to Client Portal قبل الحفظ\n5. تصل إشعار داخل التطبيق إلى جهة الاتصال فوراً، وإشعار دفع إن كانت هذه الميزة مفعّلة لديه\n\nمن جانب العميل – إدارة تفضيلات الإشعارات:\n1. يسجّل العميل دخوله إلى بوابة العملاء\n2. يتوجه إلى الإعدادات [Settings] ثم Notification Preferences\n3. يفعّل أو يعطّل إشعارات التطبيق وإشعارات الدفع الخاصة بمشاركة الملفات\n4. يحفظ التفضيلات",
       "published": "2026-07-06"
     }
   ]
